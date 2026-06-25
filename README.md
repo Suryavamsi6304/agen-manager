@@ -1,17 +1,22 @@
 # Intelligent Model Router Agent
 
-An advanced AI agent that intelligently routes tasks to the most appropriate AI model based on complexity, domain, and requirements across GitHub Copilot Pro's complete model catalog.
+An AI routing prompt that classifies each request and chooses the best-fit GitHub Copilot Pro model category before responding.
 
 ## Overview
 
-This agent analyzes incoming requests and automatically selects the optimal model from GitHub Copilot Pro's extensive catalog.
+This repository provides a ready-to-use prompt for an intelligent model-routing agent that:
+
+- evaluates complexity, scope, reasoning depth, code intensity, and urgency
+- prefers the simplest model that can solve the task well
+- escalates only when deeper reasoning or more autonomy is genuinely needed
+- keeps model selection mostly invisible unless explanation is useful
 
 ## Files
 
-- `agent-prompt.md` - Main system prompt for the agent
-- `model-catalog.md` - Model selection reference
-- `examples/` - Example task routing scenarios
+- `agent-prompt.md` - Main routing prompt
+- `model-catalog.md` - Quick reference for model categories and escalation
+- `examples/routing-examples.md` - Sample routing decisions
 
 ## Usage
 
-Use the prompt in `agent-prompt.md` as the system prompt for your agent configuration.
+Use `agent-prompt.md` as the core system prompt.
